@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<modeloWebBD xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" dslVersion="1.0.0.0" Id="fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b" xmlns="http://schemas.microsoft.com/dsltools/DERAWebBD">
+  <elements>
+    <entidad Id="2ce47eec-b1cd-442e-8a9f-7e9e46f57720" name="Alumno">
+      <atributo>
+        <entidadTieneAtributo Id="10aedc4b-c6b2-413a-ba45-7739162158f4">
+          <atributo Id="e1834db1-d99e-4172-9626-638b384abf6a" permiteNulos="false" permiteRepetidos="false" longitud="9" esClavePrimaria="true" nombre="DNI" />
+        </entidadTieneAtributo>
+        <entidadTieneAtributo Id="f830d3b1-1cb8-4100-907e-9f72d04bbf62">
+          <atributo Id="85891a2b-b449-422e-94e2-b87221b96d03" permiteNulos="false" permiteRepetidos="true" longitud="50" esClavePrimaria="false" nombre="Apellidos" />
+        </entidadTieneAtributo>
+        <entidadTieneAtributo Id="6dd5a322-3007-4eff-8c16-a03439c6e32e">
+          <atributo Id="91db4514-20b3-459a-bdba-eada0f819b05" permiteNulos="false" permiteRepetidos="true" longitud="50" esClavePrimaria="false" nombre="Nombre" />
+        </entidadTieneAtributo>
+      </atributo>
+    </entidad>
+    <entidad Id="29591f78-a97e-46ed-8d1d-2d3699554a03" name="Asignatura">
+      <atributo>
+        <entidadTieneAtributo Id="5903bc58-479b-4d84-80ee-f7a16222e53d">
+          <atributo Id="03c1160d-d5b6-4e41-bf79-a4502e07d33c" permiteNulos="false" permiteRepetidos="false" longitud="20" esClavePrimaria="true" nombre="Nombre_A" />
+        </entidadTieneAtributo>
+        <entidadTieneAtributo Id="c51e5ead-83b7-49b1-ad23-890774aaa34d">
+          <atributo Id="ae8497ce-8aa7-48ef-b01d-4e679acdbda8" tipoDato="INTEGER" permiteNulos="false" permiteRepetidos="true" longitud="2" esClavePrimaria="false" nombre="Creditos" />
+        </entidadTieneAtributo>
+      </atributo>
+    </entidad>
+    <entidad Id="53301bc3-37c3-4876-8631-36b96571d9fb" name="Profesor">
+      <atributo>
+        <entidadTieneAtributo Id="7880a23f-9157-440c-a56f-830b79a885af">
+          <atributo Id="0f7d51bf-d401-4d83-9107-5c38497e56f2" tipoDato="INTEGER" permiteNulos="false" permiteRepetidos="true" esClavePrimaria="true" nombre="Matricula" />
+        </entidadTieneAtributo>
+        <entidadTieneAtributo Id="895d1743-dfa0-4293-a8d2-b5c6df2919de">
+          <atributo Id="32734610-4061-48b4-8a0e-bd29d2ce0c4e" permiteNulos="false" permiteRepetidos="false" longitud="50" esClavePrimaria="false" nombre="Nombre_P" />
+        </entidadTieneAtributo>
+      </atributo>
+    </entidad>
+  </elements>
+  <relacionBinaria>
+    <modeloWebBDTieneRelacionBinaria Id="c8fae2c0-78bc-4c1a-aa63-83d91c529c04">
+      <relacionBinaria Id="59524a21-90a2-4883-a915-9a2c297f9c80" nombre="Cursa" cardinalidadMaxima="M" cardinalidadMinima="N">
+        <entidad>
+          <relacionBinariaReferenciasEntidad Id="e545214c-e0d7-4c3f-8d51-0fa7d4570718">
+            <exampleElementMoniker name="/fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b/Asignatura" />
+          </relacionBinariaReferenciasEntidad>
+          <relacionBinariaReferenciasEntidad Id="4d7eea98-5d7e-432e-bd36-1e8bc8479000">
+            <exampleElementMoniker name="/fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b/Alumno" />
+          </relacionBinariaReferenciasEntidad>
+        </entidad>
+      </relacionBinaria>
+    </modeloWebBDTieneRelacionBinaria>
+    <modeloWebBDTieneRelacionBinaria Id="2b3e7757-8c90-4742-9e99-bedbfe6aee95">
+      <relacionBinaria Id="6e3ebb9c-0345-4a58-a277-62eb60ffbb04" nombre="Imparte" cardinalidadMaxima="1" cardinalidadMinima="1">
+        <entidad>
+          <relacionBinariaReferenciasEntidad Id="0109b015-0605-4cbd-a43f-d4823902d719">
+            <exampleElementMoniker name="/fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b/Profesor" />
+          </relacionBinariaReferenciasEntidad>
+          <relacionBinariaReferenciasEntidad Id="47fd4a0c-0b56-48b7-af8a-9431755686d2">
+            <exampleElementMoniker name="/fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b/Asignatura" />
+          </relacionBinariaReferenciasEntidad>
+        </entidad>
+      </relacionBinaria>
+    </modeloWebBDTieneRelacionBinaria>
+  </relacionBinaria>
+</modeloWebBD>

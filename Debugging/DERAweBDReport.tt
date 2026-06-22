@@ -1,0 +1,114 @@
+﻿<#@ template inherits="Microsoft.VisualStudio.TextTemplating.VSHost.ModelingTextTransformation" #>
+<#@ output extension=".sql" #>
+<#@ DERAWebBD processor="DERAWebBDDirectiveProcessor" requires="fileName='Modelo1.dwbd'" #>
+<#@ import namespace="RGGIPS2026.DERAweBD" #>
+<#@ import namespace="Microsoft.VisualStudio.Modeling" #>
+
+-- Generacion automatica de Base de Datos MySQL
+CREATE DATABASE MiBaseDeDatos;
+USE MiBaseDeDatos;
+
+<#
+    // 1. GENERACIÓN DE LAS TABLAS DE ENTIDADES
+    foreach (Entidad entidad in this.Store.ElementDirectory.FindElements<Entidad>()) 
+    {
+#>
+CREATE TABLE IF NOT EXISTS <#= entidad.Name #> (
+<#
+        int totalAtributos = entidad.Atributo.Count;
+        int contador = 0;
+
+        foreach (Atributo atributo in entidad.Atributo) 
+        {
+            contador++;
+            
+            bool esPK = atributo.esClavePrimaria;
+            string pk = esPK ? " PRIMARY KEY" : "";
+            
+            string nulo = atributo.PermiteNulos ? "" : " NOT NULL";
+            string unico = (!atributo.PermiteRepetidos && !esPK) ? " UNIQUE" : "";
+            
+            string tipo = atributo.TipoDato.ToString();
+            
+            if (!string.IsNullOrEmpty(tipo)) 
+            {
+                tipo = tipo.ToUpper();
+                if (tipo == "VARCHAR" || tipo == "CHAR" || tipo == "ALFANUMERICO" || tipo == "STRING") {
+                    string longi = string.IsNullOrEmpty(atributo.Longitud) ? "50" : atributo.Longitud;
+                    tipo = "VARCHAR(" + longi + ")";
+                } else if (tipo == "INTEGER" || tipo == "INT" || tipo == "ENTERO") {
+                    tipo = "INTEGER"; 
+                } else if (tipo == "DOUBLE" || tipo == "REAL" || tipo == "FLOAT") {
+                    tipo = "DOUBLE";
+                } else if (tipo == "BOOLEAN" || tipo == "BOOL") {
+                    tipo = "BOOLEAN";
+                } else {
+                    tipo = atributo.TipoDato.ToString(); 
+                }
+            }
+            else 
+            {
+                tipo = "VARCHAR(50)"; 
+            }
+
+            string coma = (contador == totalAtributos) ? "" : ",";
+#>
+    <#= atributo.Nombre #> <#= tipo #><#= nulo #><#= unico #><#= pk #><#= coma #>
+<#
+        }
+#>
+);
+
+<#
+    }
+
+    // 2. GENERACIÓN DE TABLAS DE RELACIONES N:M
+    foreach (RelacionBinaria relacion in this.Store.ElementDirectory.FindElements<RelacionBinaria>())
+    {
+        if (relacion.CardinalidadMaxima.ToUpper().Contains("N") || relacion.CardinalidadMaxima.ToUpper().Contains("M"))
+        {
+            if (relacion.Entidad.Count >= 2) 
+            {
+                Entidad origen = relacion.Entidad[0];
+                Entidad destino = relacion.Entidad[1];
+
+                string pkOrigenNombre = ""; string pkOrigenTipo = "";
+                foreach(Atributo a in origen.Atributo) {
+                    if(a.esClavePrimaria) { pkOrigenNombre = a.Nombre; pkOrigenTipo = a.TipoDato.ToString(); break; }
+                }
+
+                string pkDestinoNombre = ""; string pkDestinoTipo = "";
+                foreach(Atributo a in destino.Atributo) {
+                    if(a.esClavePrimaria) { pkDestinoNombre = a.Nombre; pkDestinoTipo = a.TipoDato.ToString(); break; }
+                }
+
+                if (string.IsNullOrEmpty(pkOrigenTipo)) pkOrigenTipo = "VARCHAR(50)";
+                else {
+                    string t = pkOrigenTipo.ToUpper();
+                    if (t == "VARCHAR" || t == "STRING" || t == "ALFANUMERICO" || t == "CHAR") pkOrigenTipo = "VARCHAR(50)";
+                    else if (t == "INTEGER" || t == "INT" || t == "ENTERO") pkOrigenTipo = "INTEGER";
+                    else if (t == "DOUBLE" || t == "REAL" || t == "FLOAT") pkOrigenTipo = "DOUBLE";
+                    else if (t == "BOOLEAN" || t == "BOOL") pkOrigenTipo = "BOOLEAN";
+                }
+
+                if (string.IsNullOrEmpty(pkDestinoTipo)) pkDestinoTipo = "VARCHAR(50)";
+                else {
+                    string t = pkDestinoTipo.ToUpper();
+                    if (t == "VARCHAR" || t == "STRING" || t == "ALFANUMERICO" || t == "CHAR") pkDestinoTipo = "VARCHAR(50)";
+                    else if (t == "INTEGER" || t == "INT" || t == "ENTERO") pkDestinoTipo = "INTEGER";
+                    else if (t == "DOUBLE" || t == "REAL" || t == "FLOAT") pkDestinoTipo = "DOUBLE";
+                    else if (t == "BOOLEAN" || t == "BOOL") pkDestinoTipo = "BOOLEAN";
+                }
+#>
+CREATE TABLE IF NOT EXISTS <#= relacion.Nombre #> (
+    <#= pkOrigenNombre #> <#= pkOrigenTipo #> NOT NULL,
+    <#= pkDestinoNombre #> <#= pkDestinoTipo #> NOT NULL,
+    FOREIGN KEY (<#= pkOrigenNombre #>) REFERENCES <#= origen.Name #> (<#= pkOrigenNombre #>),
+    FOREIGN KEY (<#= pkDestinoNombre #>) REFERENCES <#= destino.Name #> (<#= pkDestinoNombre #>)
+);
+
+<#
+            }
+        }
+    }
+#>

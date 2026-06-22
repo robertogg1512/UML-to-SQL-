@@ -1,0 +1,23 @@
+﻿<#@ template inherits="Microsoft.VisualStudio.TextTemplating.VSHost.ModelingTextTransformation" #>
+<#@ output extension=".sql" #>
+<#@ DERAweBD processor="DERAweBDDirectiveProcessor" requires="fileName='Modelo1.dwbd'" #>
+<#@ import namespace="RGGIPS2026.DERAweBD" #>
+<#@ import namespace="Microsoft.VisualStudio.Modeling" #>
+
+-- Generacion automatica de Base de Datos MySQL
+
+CREATE DATABASE MiBaseDeDatos;
+USE MiBaseDeDatos;
+
+<#
+    // Buscamos TODAS las entidades
+    foreach (Entidad entidad in this.Store.ElementDirectory.FindElements<Entidad>()) 
+    {
+#>
+CREATE TABLE <#= entidad.Nombre #> (
+    -- Aqui iran los atributos
+);
+
+<#
+    }
+#>

@@ -1,0 +1,28 @@
+﻿
+-- Generacion automatica de Base de Datos MySQL
+CREATE DATABASE MiBaseDeDatos;
+USE MiBaseDeDatos;
+
+CREATE TABLE IF NOT EXISTS Alumno (
+    DNI VARCHAR(9) NOT NULL PRIMARY KEY,
+    Apellidos VARCHAR(50) NOT NULL,
+    Nombre VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS Asignatura (
+    Nombre_A VARCHAR(20) NOT NULL PRIMARY KEY,
+    Creditos INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS Profesor (
+    Matricula INTEGER NOT NULL PRIMARY KEY,
+    Nombre_P VARCHAR(50) NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS Cursa (
+    Nombre_A VARCHAR(50) NOT NULL,
+    DNI VARCHAR(50) NOT NULL,
+    FOREIGN KEY (Nombre_A) REFERENCES Asignatura (Nombre_A),
+    FOREIGN KEY (DNI) REFERENCES Alumno (DNI)
+);
+

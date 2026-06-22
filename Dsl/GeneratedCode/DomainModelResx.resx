@@ -1,0 +1,1031 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="RGGIPS2026.DERAweBD.DERAWebBDDomainModel.Description" xml:space="preserve">
+    <value>Description for RGGIPS2026.DERAweBD.DERAweBD</value>
+    <comment>Description for DslLibrary &apos;DERAWebBD&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.DERAWebBDDomainModel.DisplayName" xml:space="preserve">
+    <value>DERAweBD</value>
+    <comment>DisplayName for DslLibrary &apos;DERAWebBD&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBD.Description" xml:space="preserve">
+    <value>The root in which all other elements are embedded. Appears as a diagram.</value>
+    <comment>Description for DomainClass &apos;ModeloWebBD&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBD.DisplayName" xml:space="preserve">
+    <value>Modelo Web BD</value>
+    <comment>DisplayName for DomainClass &apos;ModeloWebBD&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Entidad.Description" xml:space="preserve">
+    <value>Elements embedded in the model. Appear as boxes on the diagram.</value>
+    <comment>Description for DomainClass &apos;Entidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Entidad.DisplayName" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>DisplayName for DomainClass &apos;Entidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Entidad/Name.Description" xml:space="preserve">
+    <value>Description for RGGIPS2026.DERAweBD.ExampleElement.Name</value>
+    <comment>Description for DomainProperty &apos;Name&apos; on DomainClass &apos;Entidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Entidad/Name.DisplayName" xml:space="preserve">
+    <value>Name</value>
+    <comment>DisplayName for DomainProperty &apos;Name&apos; on DomainClass &apos;Entidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.Atributo</value>
+    <comment>Description for DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/TipoDato.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.Atributo.Tipo Dato</value>
+    <comment>Description for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/TipoDato.DisplayName" xml:space="preserve">
+    <value>Tipo Dato</value>
+    <comment>DisplayName for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/PermiteNulos.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.Atributo.Permite Nulos</value>
+    <comment>Description for DomainProperty &apos;PermiteNulos&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/PermiteNulos.DisplayName" xml:space="preserve">
+    <value>Permite Nulos</value>
+    <comment>DisplayName for DomainProperty &apos;PermiteNulos&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/PermiteRepetidos.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.Atributo.Permite Repetidos</value>
+    <comment>Description for DomainProperty &apos;PermiteRepetidos&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/PermiteRepetidos.DisplayName" xml:space="preserve">
+    <value>Permite Repetidos</value>
+    <comment>DisplayName for DomainProperty &apos;PermiteRepetidos&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/Longitud.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.Atributo.Longitud</value>
+    <comment>Description for DomainProperty &apos;Longitud&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/Longitud.DisplayName" xml:space="preserve">
+    <value>Longitud</value>
+    <comment>DisplayName for DomainProperty &apos;Longitud&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/esClavePrimaria.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.Atributo.Es Clave Primaria</value>
+    <comment>Description for DomainProperty &apos;esClavePrimaria&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/esClavePrimaria.DisplayName" xml:space="preserve">
+    <value>Es Clave Primaria</value>
+    <comment>DisplayName for DomainProperty &apos;esClavePrimaria&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/Nombre.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.Atributo.Nombre</value>
+    <comment>Description for DomainProperty &apos;Nombre&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.Atributo/Nombre.DisplayName" xml:space="preserve">
+    <value>Nombre</value>
+    <comment>DisplayName for DomainProperty &apos;Nombre&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinaria</value>
+    <comment>Description for DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria.DisplayName" xml:space="preserve">
+    <value>Relacion Binaria</value>
+    <comment>DisplayName for DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria/Nombre.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinaria.Nombre</value>
+    <comment>Description for DomainProperty &apos;Nombre&apos; on DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria/Nombre.DisplayName" xml:space="preserve">
+    <value>Nombre</value>
+    <comment>DisplayName for DomainProperty &apos;Nombre&apos; on DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria/CardinalidadMaxima.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinaria.Cardinalidad Maxima</value>
+    <comment>Description for DomainProperty &apos;CardinalidadMaxima&apos; on DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria/CardinalidadMaxima.DisplayName" xml:space="preserve">
+    <value>Cardinalidad Maxima</value>
+    <comment>DisplayName for DomainProperty &apos;CardinalidadMaxima&apos; on DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria/CardinalidadMinima.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinaria.Cardinalidad Minima</value>
+    <comment>Description for DomainProperty &apos;CardinalidadMinima&apos; on DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinaria/CardinalidadMinima.DisplayName" xml:space="preserve">
+    <value>Cardinalidad Minima</value>
+    <comment>DisplayName for DomainProperty &apos;CardinalidadMinima&apos; on DomainClass &apos;RelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPortal.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPortal</value>
+    <comment>Description for DomainClass &apos;EstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPortal.DisplayName" xml:space="preserve">
+    <value>Estilo Portal</value>
+    <comment>DisplayName for DomainClass &apos;EstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPortal/ColorFondo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPortal.Color Fondo</value>
+    <comment>Description for DomainProperty &apos;ColorFondo&apos; on DomainClass &apos;EstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPortal/ColorFondo.DisplayName" xml:space="preserve">
+    <value>Color Fondo</value>
+    <comment>DisplayName for DomainProperty &apos;ColorFondo&apos; on DomainClass &apos;EstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPortal/Titulo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPortal.Titulo</value>
+    <comment>Description for DomainProperty &apos;Titulo&apos; on DomainClass &apos;EstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPortal/Titulo.DisplayName" xml:space="preserve">
+    <value>Titulo</value>
+    <comment>DisplayName for DomainProperty &apos;Titulo&apos; on DomainClass &apos;EstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPagina</value>
+    <comment>Description for DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina.DisplayName" xml:space="preserve">
+    <value>Estilo Pagina</value>
+    <comment>DisplayName for DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/Color.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPagina.Color</value>
+    <comment>Description for DomainProperty &apos;Color&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/Color.DisplayName" xml:space="preserve">
+    <value>Color</value>
+    <comment>DisplayName for DomainProperty &apos;Color&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/Tamaño.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPagina.Tamaño</value>
+    <comment>Description for DomainProperty &apos;Tamaño&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/Tamaño.DisplayName" xml:space="preserve">
+    <value>Tamaño</value>
+    <comment>DisplayName for DomainProperty &apos;Tamaño&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/Alineacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPagina.Alineacion</value>
+    <comment>Description for DomainProperty &apos;Alineacion&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/Alineacion.DisplayName" xml:space="preserve">
+    <value>Alineacion</value>
+    <comment>DisplayName for DomainProperty &apos;Alineacion&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/TipoLetra.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloPagina.Tipo Letra</value>
+    <comment>Description for DomainProperty &apos;TipoLetra&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloPagina/TipoLetra.DisplayName" xml:space="preserve">
+    <value>Tipo Letra</value>
+    <comment>DisplayName for DomainProperty &apos;TipoLetra&apos; on DomainClass &apos;EstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloCampo</value>
+    <comment>Description for DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo.DisplayName" xml:space="preserve">
+    <value>Estilo Campo</value>
+    <comment>DisplayName for DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/Color.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloCampo.Color</value>
+    <comment>Description for DomainProperty &apos;Color&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/Color.DisplayName" xml:space="preserve">
+    <value>Color</value>
+    <comment>DisplayName for DomainProperty &apos;Color&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/Tamaño.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloCampo.Tamaño</value>
+    <comment>Description for DomainProperty &apos;Tamaño&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/Tamaño.DisplayName" xml:space="preserve">
+    <value>Tamaño</value>
+    <comment>DisplayName for DomainProperty &apos;Tamaño&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/Alineacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloCampo.Alineacion</value>
+    <comment>Description for DomainProperty &apos;Alineacion&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/Alineacion.DisplayName" xml:space="preserve">
+    <value>Alineacion</value>
+    <comment>DisplayName for DomainProperty &apos;Alineacion&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/TipoLetra.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloCampo.Tipo Letra</value>
+    <comment>Description for DomainProperty &apos;TipoLetra&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/TipoLetra.DisplayName" xml:space="preserve">
+    <value>Tipo Letra</value>
+    <comment>DisplayName for DomainProperty &apos;TipoLetra&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/FormatoVisualizacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EstiloCampo.Formato Visualizacion</value>
+    <comment>Description for DomainProperty &apos;FormatoVisualizacion&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EstiloCampo/FormatoVisualizacion.DisplayName" xml:space="preserve">
+    <value>Formato Visualizacion</value>
+    <comment>DisplayName for DomainProperty &apos;FormatoVisualizacion&apos; on DomainClass &apos;EstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RestriccionDominio</value>
+    <comment>Description for DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio.DisplayName" xml:space="preserve">
+    <value>Restriccion Dominio</value>
+    <comment>DisplayName for DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/TipoRestriccion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RestriccionDominio.Tipo Restriccion</value>
+    <comment>Description for DomainProperty &apos;TipoRestriccion&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/TipoRestriccion.DisplayName" xml:space="preserve">
+    <value>Tipo Restriccion</value>
+    <comment>DisplayName for DomainProperty &apos;TipoRestriccion&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/ValorMinimo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RestriccionDominio.Valor Minimo</value>
+    <comment>Description for DomainProperty &apos;ValorMinimo&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/ValorMinimo.DisplayName" xml:space="preserve">
+    <value>Valor Minimo</value>
+    <comment>DisplayName for DomainProperty &apos;ValorMinimo&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/ValorMaximo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RestriccionDominio.Valor Maximo</value>
+    <comment>Description for DomainProperty &apos;ValorMaximo&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/ValorMaximo.DisplayName" xml:space="preserve">
+    <value>Valor Maximo</value>
+    <comment>DisplayName for DomainProperty &apos;ValorMaximo&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/ValoresEnumerado.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RestriccionDominio.Valores Enumerado</value>
+    <comment>Description for DomainProperty &apos;ValoresEnumerado&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RestriccionDominio/ValoresEnumerado.DisplayName" xml:space="preserve">
+    <value>Valores Enumerado</value>
+    <comment>DisplayName for DomainProperty &apos;ValoresEnumerado&apos; on DomainClass &apos;RestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoRelacion</value>
+    <comment>Description for DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion.DisplayName" xml:space="preserve">
+    <value>Atributo Relacion</value>
+    <comment>DisplayName for DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/Nombre.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoRelacion.Nombre</value>
+    <comment>Description for DomainProperty &apos;Nombre&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/Nombre.DisplayName" xml:space="preserve">
+    <value>Nombre</value>
+    <comment>DisplayName for DomainProperty &apos;Nombre&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/TipoDato.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoRelacion.Tipo Dato</value>
+    <comment>Description for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/TipoDato.DisplayName" xml:space="preserve">
+    <value>Tipo Dato</value>
+    <comment>DisplayName for DomainProperty &apos;TipoDato&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/PermiteNulos.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoRelacion.Permite Nulos</value>
+    <comment>Description for DomainProperty &apos;PermiteNulos&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/PermiteNulos.DisplayName" xml:space="preserve">
+    <value>Permite Nulos</value>
+    <comment>DisplayName for DomainProperty &apos;PermiteNulos&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/PermiteRepetidos.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoRelacion.Permite Repetidos</value>
+    <comment>Description for DomainProperty &apos;PermiteRepetidos&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/PermiteRepetidos.DisplayName" xml:space="preserve">
+    <value>Permite Repetidos</value>
+    <comment>DisplayName for DomainProperty &apos;PermiteRepetidos&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/Longitud.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoRelacion.Longitud</value>
+    <comment>Description for DomainProperty &apos;Longitud&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoRelacion/Longitud.DisplayName" xml:space="preserve">
+    <value>Longitud</value>
+    <comment>DisplayName for DomainProperty &apos;Longitud&apos; on DomainClass &apos;AtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades.Description" xml:space="preserve">
+    <value>Embedding relationship between the Model and Elements</value>
+    <comment>Description for DomainClass &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades.DisplayName" xml:space="preserve">
+    <value>Modelo Web BDContiene Entidades</value>
+    <comment>DisplayName for DomainClass &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades/ModeloWebBD.Description" xml:space="preserve">
+    <value></value>
+    <comment>Description for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades/ModeloWebBD.DisplayName" xml:space="preserve">
+    <value>Modelo Web BD</value>
+    <comment>DisplayName for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades/ModeloWebBD.PropertyDisplayName" xml:space="preserve">
+    <value>Elements</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades/Element.Description" xml:space="preserve">
+    <value></value>
+    <comment>Description for DomainRole &apos;Element&apos; on DomainRelationship &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades/Element.DisplayName" xml:space="preserve">
+    <value>Element</value>
+    <comment>DisplayName for DomainRole &apos;Element&apos; on DomainRelationship &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDContieneEntidades/Element.PropertyDisplayName" xml:space="preserve">
+    <value>Modelo Web BD</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Element&apos; on DomainRelationship &apos;ModeloWebBDContieneEntidades&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria</value>
+    <comment>Description for DomainClass &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria.DisplayName" xml:space="preserve">
+    <value>Modelo Web BDTiene Relacion Binaria</value>
+    <comment>DisplayName for DomainClass &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria/ModeloWebBD.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria.ModeloWebBD</value>
+    <comment>Description for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria/ModeloWebBD.DisplayName" xml:space="preserve">
+    <value>Modelo Web BD</value>
+    <comment>DisplayName for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria/ModeloWebBD.PropertyDisplayName" xml:space="preserve">
+    <value>Relacion Binaria</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria/RelacionBinaria.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria.RelacionBinaria</value>
+    <comment>Description for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria/RelacionBinaria.DisplayName" xml:space="preserve">
+    <value>Relacion Binaria</value>
+    <comment>DisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneRelacionBinaria/RelacionBinaria.PropertyDisplayName" xml:space="preserve">
+    <value>Modelo Web BD</value>
+    <comment>PropertyDisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;ModeloWebBDTieneRelacionBinaria&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal</value>
+    <comment>Description for DomainClass &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal.DisplayName" xml:space="preserve">
+    <value>Modelo Web BDTiene Estilo Portal</value>
+    <comment>DisplayName for DomainClass &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal/ModeloWebBD.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal.ModeloWebBD</value>
+    <comment>Description for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal/ModeloWebBD.DisplayName" xml:space="preserve">
+    <value>Modelo Web BD</value>
+    <comment>DisplayName for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal/ModeloWebBD.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Portal</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ModeloWebBD&apos; on DomainRelationship &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal/EstiloPortal.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal.EstiloPortal</value>
+    <comment>Description for DomainRole &apos;EstiloPortal&apos; on DomainRelationship &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal/EstiloPortal.DisplayName" xml:space="preserve">
+    <value>Estilo Portal</value>
+    <comment>DisplayName for DomainRole &apos;EstiloPortal&apos; on DomainRelationship &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.ModeloWebBDTieneEstiloPortal/EstiloPortal.PropertyDisplayName" xml:space="preserve">
+    <value>Modelo Web BD</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloPortal&apos; on DomainRelationship &apos;ModeloWebBDTieneEstiloPortal&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EntidadTieneAtributo</value>
+    <comment>Description for DomainClass &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo.DisplayName" xml:space="preserve">
+    <value>Entidad Tiene Atributo</value>
+    <comment>DisplayName for DomainClass &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo/Entidad.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EntidadTieneAtributo.Entidad</value>
+    <comment>Description for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo/Entidad.DisplayName" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>DisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo/Entidad.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo/Atributo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EntidadTieneAtributo.Atributo</value>
+    <comment>Description for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo/Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneAtributo/Atributo.PropertyDisplayName" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;EntidadTieneAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina</value>
+    <comment>Description for DomainClass &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina.DisplayName" xml:space="preserve">
+    <value>Entidad Tiene Estilo Pagina</value>
+    <comment>DisplayName for DomainClass &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina/Entidad.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina.Entidad</value>
+    <comment>Description for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina/Entidad.DisplayName" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>DisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina/Entidad.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Pagina</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina/EstiloPagina.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina.EstiloPagina</value>
+    <comment>Description for DomainRole &apos;EstiloPagina&apos; on DomainRelationship &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina/EstiloPagina.DisplayName" xml:space="preserve">
+    <value>Estilo Pagina</value>
+    <comment>DisplayName for DomainRole &apos;EstiloPagina&apos; on DomainRelationship &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.EntidadTieneEstiloPagina/EstiloPagina.PropertyDisplayName" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloPagina&apos; on DomainRelationship &apos;EntidadTieneEstiloPagina&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo</value>
+    <comment>Description for DomainClass &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo.DisplayName" xml:space="preserve">
+    <value>Atributo Tiene Estilo Campo</value>
+    <comment>DisplayName for DomainClass &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo/Atributo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo.Atributo</value>
+    <comment>Description for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo/Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo/Atributo.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Campo</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo/EstiloCampo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo.EstiloCampo</value>
+    <comment>Description for DomainRole &apos;EstiloCampo&apos; on DomainRelationship &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo/EstiloCampo.DisplayName" xml:space="preserve">
+    <value>Estilo Campo</value>
+    <comment>DisplayName for DomainRole &apos;EstiloCampo&apos; on DomainRelationship &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneEstiloCampo/EstiloCampo.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloCampo&apos; on DomainRelationship &apos;AtributoTieneEstiloCampo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio</value>
+    <comment>Description for DomainClass &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio.DisplayName" xml:space="preserve">
+    <value>Atributo Tiene Restriccion Dominio</value>
+    <comment>DisplayName for DomainClass &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio/Atributo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio.Atributo</value>
+    <comment>Description for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio/Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio/Atributo.PropertyDisplayName" xml:space="preserve">
+    <value>Restriccion Dominio</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Atributo&apos; on DomainRelationship &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio/RestriccionDominio.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio.RestriccionDominio</value>
+    <comment>Description for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio/RestriccionDominio.DisplayName" xml:space="preserve">
+    <value>Restriccion Dominio</value>
+    <comment>DisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.AtributoTieneRestriccionDominio/RestriccionDominio.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>PropertyDisplayName for DomainRole &apos;RestriccionDominio&apos; on DomainRelationship &apos;AtributoTieneRestriccionDominio&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion</value>
+    <comment>Description for DomainClass &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion.DisplayName" xml:space="preserve">
+    <value>Relacion Binaria Tiene Atributo Relacion</value>
+    <comment>DisplayName for DomainClass &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion/RelacionBinaria.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion.RelacionBinaria</value>
+    <comment>Description for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion/RelacionBinaria.DisplayName" xml:space="preserve">
+    <value>Relacion Binaria</value>
+    <comment>DisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion/RelacionBinaria.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo Relacion</value>
+    <comment>PropertyDisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion/AtributoRelacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion.AtributoRelacion</value>
+    <comment>Description for DomainRole &apos;AtributoRelacion&apos; on DomainRelationship &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion/AtributoRelacion.DisplayName" xml:space="preserve">
+    <value>Atributo Relacion</value>
+    <comment>DisplayName for DomainRole &apos;AtributoRelacion&apos; on DomainRelationship &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaTieneAtributoRelacion/AtributoRelacion.PropertyDisplayName" xml:space="preserve">
+    <value>Relacion Binaria</value>
+    <comment>PropertyDisplayName for DomainRole &apos;AtributoRelacion&apos; on DomainRelationship &apos;RelacionBinariaTieneAtributoRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad</value>
+    <comment>Description for DomainClass &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad.DisplayName" xml:space="preserve">
+    <value>Relacion Binaria Referencias Entidad</value>
+    <comment>DisplayName for DomainClass &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad/RelacionBinaria.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad.RelacionBinaria</value>
+    <comment>Description for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad/RelacionBinaria.DisplayName" xml:space="preserve">
+    <value>Relacion Binaria</value>
+    <comment>DisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad/RelacionBinaria.PropertyDisplayName" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>PropertyDisplayName for DomainRole &apos;RelacionBinaria&apos; on DomainRelationship &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad/Entidad.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad.Entidad</value>
+    <comment>Description for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad/Entidad.DisplayName" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>DisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.RelacionBinariaReferenciasEntidad/Entidad.PropertyDisplayName" xml:space="preserve">
+    <value>Relacion Binaria</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Entidad&apos; on DomainRelationship &apos;RelacionBinariaReferenciasEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/VARCHAR.DisplayName" xml:space="preserve">
+    <value>VARCHAR</value>
+    <comment>Display name for EnumerationLiteral &apos;VARCHAR&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/VARCHAR.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.TipoDatoEnum.VARCHAR</value>
+    <comment>Description for EnumerationLiteral &apos;VARCHAR&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/INTEGER.DisplayName" xml:space="preserve">
+    <value>INTEGER</value>
+    <comment>Display name for EnumerationLiteral &apos;INTEGER&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/INTEGER.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.TipoDatoEnum.INTEGER</value>
+    <comment>Description for EnumerationLiteral &apos;INTEGER&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/DOUBLE.DisplayName" xml:space="preserve">
+    <value>DOUBLE</value>
+    <comment>Display name for EnumerationLiteral &apos;DOUBLE&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/DOUBLE.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.TipoDatoEnum.DOUBLE</value>
+    <comment>Description for EnumerationLiteral &apos;DOUBLE&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/BOOLEAN.DisplayName" xml:space="preserve">
+    <value>BOOLEAN</value>
+    <comment>Display name for EnumerationLiteral &apos;BOOLEAN&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.TipoDatoEnum/BOOLEAN.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.TipoDatoEnum.BOOLEAN</value>
+    <comment>Description for EnumerationLiteral &apos;BOOLEAN&apos; on DomainEnumeration &apos;TipoDatoEnum&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.FormaEntidad.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.FormaEntidad</value>
+    <comment>Description for DomainClass &apos;FormaEntidad&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.FormaEntidad.DisplayName" xml:space="preserve">
+    <value>Forma Entidad</value>
+    <comment>DisplayName for DomainClass &apos;FormaEntidad&apos;</comment>
+  </data>
+  <data name="FormaEntidadNombreDecoradorDefaultText" xml:space="preserve">
+    <value>NombreDecorador</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.FormaAtributo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.FormaAtributo</value>
+    <comment>Description for DomainClass &apos;FormaAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.FormaAtributo.DisplayName" xml:space="preserve">
+    <value>Forma Atributo</value>
+    <comment>DisplayName for DomainClass &apos;FormaAtributo&apos;</comment>
+  </data>
+  <data name="FormaAtributoNombreDecoradorDefaultText" xml:space="preserve">
+    <value>NombreDecorador</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="FormaAtributoDecoradorPKDefaultText" xml:space="preserve">
+    <value>DecoradorPK</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.FormaRelacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.FormaRelacion</value>
+    <comment>Description for DomainClass &apos;FormaRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.FormaRelacion.DisplayName" xml:space="preserve">
+    <value>Forma Relacion</value>
+    <comment>DisplayName for DomainClass &apos;FormaRelacion&apos;</comment>
+  </data>
+  <data name="FormaRelacionNombreDecoradorDefaultText" xml:space="preserve">
+    <value>NombreDecorador</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="FormaRelacionCardMinDecoradorDefaultText" xml:space="preserve">
+    <value>CardMinDecorador</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="FormaRelacionCardMaxDecoradorDefaultText" xml:space="preserve">
+    <value>CardMaxDecorador</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.LineaRelacion.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.LineaRelacion</value>
+    <comment>Description for DomainClass &apos;LineaRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.LineaRelacion.DisplayName" xml:space="preserve">
+    <value>Linea Relacion</value>
+    <comment>DisplayName for DomainClass &apos;LineaRelacion&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.LineaAtributo.Description" xml:space="preserve">
+    <value>Descripción de RGGIPS2026.DERAweBD.LineaAtributo</value>
+    <comment>Description for DomainClass &apos;LineaAtributo&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.LineaAtributo.DisplayName" xml:space="preserve">
+    <value>Linea Atributo</value>
+    <comment>DisplayName for DomainClass &apos;LineaAtributo&apos;</comment>
+  </data>
+  <data name="FormatList" xml:space="preserve">
+    <value>DERAweBD (*.dwbd)|*.dwbd</value>
+    <comment>A list of file format specifiers for the Save dialog box</comment>
+  </data>
+  <data name="ModelExplorerTitle" xml:space="preserve">
+    <value>DERAweBD Explorer</value>
+    <comment>Model Explorer Toolwindow title</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.DERAweBDDiagram.Description" xml:space="preserve">
+    <value>Description for RGGIPS2026.DERAweBD.DERAweBDDiagram</value>
+    <comment>Description for DomainClass &apos;DERAweBDDiagram&apos;</comment>
+  </data>
+  <data name="RGGIPS2026.DERAweBD.DERAweBDDiagram.DisplayName" xml:space="preserve">
+    <value>Minimal Language Diagram</value>
+    <comment>DisplayName for DomainClass &apos;DERAweBDDiagram&apos;</comment>
+  </data>
+  <data name="DERAweBDToolboxTab" xml:space="preserve">
+    <value>DERAweBD</value>
+    <comment>Toolbox item tab name</comment>
+  </data>
+  <data name="HerramientaEntidadToolboxItem" xml:space="preserve">
+    <value>Entidad</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="HerramientaEntidadToolboxTooltip" xml:space="preserve">
+    <value>Herramienta Entidad</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="HerramientaRelacionToolboxItem" xml:space="preserve">
+    <value>RelacionBinaria</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="HerramientaRelacionToolboxTooltip" xml:space="preserve">
+    <value>Herramienta Relacion</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="HerramientaLineaAtributoToolboxItem" xml:space="preserve">
+    <value>LineaAtributo</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="HerramientaLineaAtributoToolboxTooltip" xml:space="preserve">
+    <value>Herramienta Linea Atributo</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="HerramientaLineaRelacionToolboxItem" xml:space="preserve">
+    <value>LineaRelacion</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="HerramientaLineaRelacionToolboxTooltip" xml:space="preserve">
+    <value>Herramienta Linea Relacion</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="HerramientaAtributoToolboxItem" xml:space="preserve">
+    <value>HerramientaAtributo</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="HerramientaAtributoToolboxTooltip" xml:space="preserve">
+    <value>Herramienta Atributo</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="UnresolvedToolboxItem" xml:space="preserve">
+    <value>ToolboxItem {0} was not found</value>
+    <comment>Invalid toolId</comment>
+  </data>
+  <data name="UnsupportedToolboxFormat" xml:space="preserve">
+    <value>Unsupported toolbox format: {0}</value>
+    <comment>Unsupported format Id</comment>
+  </data>
+  <data name="UnrecognizedElementType" xml:space="preserve">
+    <value>ElementType {0} is not recognized as a type of domain class which belongs to this domain model.</value>
+    <comment>Incorrect ElementType passed in to Model.CreateElement method</comment>
+  </data>
+  <data name="UnrecognizedElementLinkType" xml:space="preserve">
+    <value>ElementLinkType {0} is not recognized as a type of domain relationship which belongs to this domain model.</value>
+    <comment>Incorrect ElementLinkType passed in to Model.CreateElementLink method</comment>
+  </data>
+  <data name="AmbiguousSchema" xml:space="preserve">
+    <value>More than one schema found for target namespace &apos;{0}&apos;, use the first one at &apos;{1}&apos;.</value>
+    <comment>Serialization Warning: AmbiguousSchema</comment>
+  </data>
+  <data name="ExpectingFullFormRelationship" xml:space="preserve">
+    <value>Element &apos;{0}&apos; is treated as the target role-player of a relationship &apos;{1}&apos; instance, which should be serialized in full-form.</value>
+    <comment>Serialization Warning: ExpectingFullFormRelationship</comment>
+  </data>
+  <data name="ExpectingShortFormRelationship" xml:space="preserve">
+    <value>Instances of relationship &apos;{0}&apos; should be serialized in short-form.</value>
+    <comment>Serialization Warning: ExpectingShortFormRelationship</comment>
+  </data>
+  <data name="IgnoredPropertyValue" xml:space="preserve">
+    <value>Invalid property value &apos;{0}&apos; for property &apos;{1}&apos; with type &apos;{2}&apos;, ignored.</value>
+    <comment>Serialization Warning: IgnoredPropertyValue</comment>
+  </data>
+  <data name="MissingId" xml:space="preserve">
+    <value>Missing &apos;Id&apos; attribute, a new Guid &apos;{0}&apos; is auto-generated.</value>
+    <comment>Serialization Warning: MissingId</comment>
+  </data>
+  <data name="MonikerResolvedToDuplicateLink" xml:space="preserve">
+    <value>Resolving moniker &apos;{0}&apos; causes a duplicate link to be created, so the link and the moniker are ignored.</value>
+    <comment>Serialization Warning: MonikerResolvedToDuplicateLink</comment>
+  </data>
+  <data name="NoSchema" xml:space="preserve">
+    <value>Cannot find a schema that defines target namespace &apos;{0}&apos;, schema validation skipped.</value>
+    <comment>Serialization Warning: NoSchema</comment>
+  </data>
+  <data name="UnexpectedXmlElement" xml:space="preserve">
+    <value>Unexpected XML element &apos;{0}&apos;, ignored.</value>
+    <comment>Serialization Warning: UnexpectedXmlElement</comment>
+  </data>
+  <data name="AmbiguousMoniker" xml:space="preserve">
+    <value>Ambiguous moniker &apos;{0}&apos; encountered. It is used for both &apos;{1}&apos; and &apos;{2}&apos;.</value>
+    <comment>Serialization Error: AmbiguousMoniker</comment>
+  </data>
+  <data name="CannotMonikerizeElement" xml:space="preserve">
+    <value>Instances of DomainClass &apos;{0}&apos; cannot be serialized as a moniker.
+A DomainClass can be serialized as a moniker only if 
+1) it has a defined/inherited DomainProperty marked as IsMonikerKey=true, or 
+2) it is marked/inherited with SerializeId=true.</value>
+    <comment>Serialization Error: CannotMonikerizeElement</comment>
+  </data>
+  <data name="CannotOpenDocument" xml:space="preserve">
+    <value>Error encountered, check Error List window for details.</value>
+    <comment>Serialization Error: CannotOpenDocument</comment>
+  </data>
+  <data name="CannotSaveDocument" xml:space="preserve">
+    <value>Error encountered, check Error List window for details.</value>
+    <comment>Serialization Error: CannotSaveDocument</comment>
+  </data>
+  <data name="DanglingRelationship" xml:space="preserve">
+    <value>Relationship &apos;{0}&apos; instance is missing target role-player.</value>
+    <comment>Serialization Error: DanglingRelationship</comment>
+  </data>
+  <data name="InvalidPropertyValue" xml:space="preserve">
+    <value>Invalid property value &apos;{0}&apos; for property &apos;{1}&apos; with type &apos;{2}&apos;.</value>
+    <comment>Serialization Error: InvalidPropertyValue</comment>
+  </data>
+  <data name="MissingMoniker" xml:space="preserve">
+    <value>Missing moniker. A moniker is expected in attribute &apos;{0}&apos;.</value>
+    <comment>Serialization Error: MissingMoniker</comment>
+  </data>
+  <data name="MissingTransaction" xml:space="preserve">
+    <value>This must be called within the context of an active transaction.</value>
+    <comment>Serialization Error: MissingTransaction</comment>
+  </data>
+  <data name="UnresolvedMoniker" xml:space="preserve">
+    <value>Cannot resolve moniker &apos;{0}&apos;.</value>
+    <comment>Serialization Error: UnresolvedMoniker</comment>
+  </data>
+  <data name="VersionMismatch" xml:space="preserve">
+    <value>Unsupported version &apos;{0}&apos;, can only support &apos;{1}&apos;.</value>
+    <comment>Serialization Error: VersionMismatch</comment>
+  </data>
+  <data name="CannotCloseExistingDiagramDocument" xml:space="preserve">
+    <value>Diagram file &apos;{0}&apos; cannot be closed.</value>
+    <comment>User cancel closing diagram file. Hence, the DSL model file cannot be opened</comment>
+  </data>
+  <data name="BindingErrorOccurred" xml:space="preserve">
+    <value>Extensions for this designer may not be found as a MEF binding error has occurred. The error that occurred was:
+{0}</value>
+    <comment>MEF binding error occurred - exception message being logged in the error window so the user is aware.</comment>
+  </data>
+  <data name="InvalidSaveRootElementType" xml:space="preserve">
+    <value>&apos;{0}&apos; is not a valid root element type.</value>
+    <comment>Exception message used if an invalid root element type is passed to IDomainModelSerializer.SaveModel / SaveModelAndDiagram</comment>
+  </data>
+  <data name="InvalidSaveDiagramType" xml:space="preserve">
+    <value>&apos;{0}&apos; is not a valid diagram type.</value>
+    <comment>Exception message used if an invalid diagram type is passed to IDomainModelSerializer.SaveModelAndDiagram</comment>
+  </data>
+  <data name="MinimumMultiplicityMissingLink" xml:space="preserve">
+    <value>{0} {1} has no {2}.</value>
+    <comment>Multiplicity underflow validation.</comment>
+  </data>
+  <data name="SaveOperationCancelled" xml:space="preserve">
+    <value>Save operation cancelled.</value>
+    <comment>Message when save is cancelled on validation errors</comment>
+  </data>
+  <data name="SaveValidationFailed" xml:space="preserve">
+    <value>There were validation errors, continue save?</value>
+    <comment>Message when validation errors are found on save</comment>
+  </data>
+  <data name="UnloadableSaveValidationFailed" xml:space="preserve">
+    <value>There were validation errors. Continuing to save may cause the file to become unloadable, do you want to continue?</value>
+    <comment>Message when validation errors are found on save that will cause file to become unloadable</comment>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="HerramientaEntidadToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ExampleShapeToolBitmap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="HerramientaRelacionToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ExampleShapeToolBitmap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="HerramientaLineaAtributoToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ExampleConnectorToolBitmap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="HerramientaLineaRelacionToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ExampleConnectorToolBitmap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="HerramientaAtributoToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ExampleShapeToolBitmap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+</root>
+
+

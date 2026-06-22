@@ -1,0 +1,17 @@
+﻿<!--DSL Tools Language Template-->
+<VSTemplate Version="3.0.0" Type="Item" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<TemplateData>
+		<TemplateID>{118ff59e-29dc-41d5-90d5-630625cd269f}</TemplateID>
+		<Name Package="{99e53a59-e779-4320-ab63-e38425bdb8ac}" ID="103"/>
+		<Description Package="{99e53a59-e779-4320-ab63-e38425bdb8ac}" ID="102"/>
+		<Icon Package="{99e53a59-e779-4320-ab63-e38425bdb8ac}" ID="201" />
+		<ProjectType>CSharp</ProjectType>
+		<SortOrder>360</SortOrder>
+		<DefaultName>DERAWebBD.dwbd</DefaultName>
+	</TemplateData>
+	<TemplateContent>
+		<ProjectItem TargetFileName="$fileinputname$.dwbd">dwbd.dwbd</ProjectItem>
+		<ProjectItem TargetFileName="$fileinputname$.dwbd.diagram">dwbd.diagram</ProjectItem>
+	</TemplateContent>
+</VSTemplate>
+

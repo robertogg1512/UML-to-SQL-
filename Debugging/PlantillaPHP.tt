@@ -1,0 +1,129 @@
+﻿<#@ template inherits="Microsoft.VisualStudio.TextTemplating.VSHost.ModelingTextTransformation" hostspecific="true" #>
+<#@ output extension=".txt" #>
+<#@ DERAWebBD processor="DERAWebBDDirectiveProcessor" requires="fileName='Modelo1.dwbd'" #>
+<#@ include file="EF.Utility.CS.ttinclude" #>
+<#@ import namespace="RGGIPS2026.DERAweBD" #>
+<#@ import namespace="Microsoft.VisualStudio.Modeling" #>
+<#
+    // INICIALIZAMOS EL GESTOR DE ARCHIVOS DE LA UPM
+    var fileManager = EntityFrameworkTemplateFileManager.Create(this);
+
+    // ==========================================
+    // 1. GENERACIÓN DE PHP PARA LAS ENTIDADES
+    // ==========================================
+    foreach (Entidad entidad in this.Store.ElementDirectory.FindElements<Entidad>()) 
+    {
+        // El profesor pide usar StartNewFile para crear cada página
+        fileManager.StartNewFile("Pagina" + entidad.Name + ".php");
+        
+        string nombrePK = "";
+        foreach (Atributo a in entidad.Atributo) {
+            if (a.esClavePrimaria) { nombrePK = a.Nombre; break; }
+        }
+#>
+<html>
+<head><title><#= entidad.Name #></title></head>
+<body bgcolor="#B8D1F1">
+<?php
+if (!(isset($_GET['var<#= nombrePK #>']))) {
+?>
+<form>
+<h1><#= entidad.Name #></h1>
+<#
+        foreach (Atributo a in entidad.Atributo) {
+#>
+    <#= a.Nombre #>: <input name="var<#= a.Nombre #>" type="text" value="" ><br><br>
+<#
+        }
+#>
+<input type="submit" value="Alta" />
+</form>
+<?php
+} else {
+$conex = mysqli_connect("localhost", "root", "") or die("ERROR...");
+mysqli_select_db($conex, "MiBaseDeDatos") or die("ERROR CON LA BASE DE DATOS");
+
+<#
+        foreach (Atributo a in entidad.Atributo) {
+#>
+$<#= a.Nombre #> = $_GET['var<#= a.Nombre #>'];
+<#
+        }
+
+        string insertCols = "INSERT INTO " + entidad.Name + " VALUES (";
+        int total = entidad.Atributo.Count;
+        int count = 0;
+        foreach (Atributo a in entidad.Atributo) {
+            count++;
+            insertCols += "'$" + a.Nombre + "'";
+            if (count < total) insertCols += ", ";
+        }
+        insertCols += ")";
+#>
+$resultado = mysqli_query($conex, "<#= insertCols #>");
+if ($resultado) echo "<b>Datos Insertados</b>";
+else echo "Error en la inserción";
+mysqli_close($conex);
+}
+?>
+</body>
+</html>
+<#
+    }
+
+    // ==========================================
+    // 2. GENERACIÓN DE PHP PARA RELACIONES N:M
+    // ==========================================
+    foreach (RelacionBinaria relacion in this.Store.ElementDirectory.FindElements<RelacionBinaria>())
+    {
+        if (relacion.CardinalidadMaxima.ToUpper().Contains("N") || relacion.CardinalidadMaxima.ToUpper().Contains("M"))
+        {
+            if (relacion.Entidad.Count >= 2) 
+            {
+                Entidad origen = relacion.Entidad[0];
+                Entidad destino = relacion.Entidad[1];
+
+                string pkOrigen = "";
+                foreach (Atributo a in origen.Atributo) { if (a.esClavePrimaria) { pkOrigen = a.Nombre; break; } }
+                string pkDestino = "";
+                foreach (Atributo a in destino.Atributo) { if (a.esClavePrimaria) { pkDestino = a.Nombre; break; } }
+
+                fileManager.StartNewFile("Pagina" + relacion.Nombre + ".php");
+#>
+<html>
+<head><title><#= relacion.Nombre #></title></head>
+<body bgcolor="#B8D1F1">
+<?php
+if (!(isset($_GET['var<#= pkOrigen #>']))) {
+?>
+<form>
+<h1><#= relacion.Nombre #></h1>
+<#= pkOrigen #> (<#= origen.Name #>): <input name="var<#= pkOrigen #>" type="text" value="" ><br><br>
+<#= pkDestino #> (<#= destino.Name #>): <input name="var<#= pkDestino #>" type="text" value="" ><br><br>
+<input type="submit" value="Alta" />
+</form>
+<?php
+} else {
+$conex = mysqli_connect("localhost", "root", "") or die("ERROR...");
+mysqli_select_db($conex, "MiBaseDeDatos") or die("ERROR CON LA BASE DE DATOS");
+
+$<#= pkOrigen #> = $_GET['var<#= pkOrigen #>'];
+$<#= pkDestino #> = $_GET['var<#= pkDestino #>'];
+
+$resultado = mysqli_query($conex, "INSERT INTO <#= relacion.Nombre #> VALUES ('$<#= pkOrigen #>', '$<#= pkDestino #>')");
+if ($resultado) echo "<b>Datos Insertados</b>";
+else echo "Error en la inserción";
+mysqli_close($conex);
+}
+?>
+</body>
+</html>
+<#
+            }
+        }
+    }
+
+    // EL COMANDO FINAL OBLIGATORIO DE LA UPM
+    fileManager.Process();
+#>
+ARCHIVOS CREADOS CON EL METODO DE ENTITY FRAMEWORK.

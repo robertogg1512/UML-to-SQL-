@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<dERAweBDDiagram dslVersion="1.0.0.0" Id="9c3234c8-a1e2-4de8-a681-c8864f678bf5" absoluteBounds="0, 0, 15.375, 9" name="Modelo1">
+  <exampleModelMoniker Id="fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b" />
+  <nestedChildShapes>
+    <formaEntidad Id="6e7bdaf0-46d6-41ad-a8ce-5cb3aaa2b912" absoluteBounds="5.25, 4.25, 1.5, 1">
+      <exampleElementMoniker name="/fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b/Alumno" />
+    </formaEntidad>
+    <formaAtributo Id="49df5827-2c67-464d-9fcb-0b23f116fdbf" absoluteBounds="3.125, 4.125, 1.5, 1">
+      <monikerAtributo Id="e1834db1-d99e-4172-9626-638b384abf6a" />
+    </formaAtributo>
+    <lineaAtributo Id="1f65ba7d-c2a1-4146-b088-50e81320dd39" edgePoints="[(5.25 : 4.6875); (4.61911755623692 : 4.6875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <monikerEntidadTieneAtributo Id="10aedc4b-c6b2-413a-ba45-7739162158f4" />
+      <nodes>
+        <monikerFormaEntidad Id="6e7bdaf0-46d6-41ad-a8ce-5cb3aaa2b912" />
+        <monikerFormaAtributo Id="49df5827-2c67-464d-9fcb-0b23f116fdbf" />
+      </nodes>
+    </lineaAtributo>
+    <formaEntidad Id="3872b59a-0029-4828-8867-a454be8f70b0" absoluteBounds="10.75, 4.25, 1.5, 1">
+      <exampleElementMoniker name="/fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b/Asignatura" />
+    </formaEntidad>
+    <formaRelacion Id="d4e49571-cd81-4104-a8f5-87fabc59e028" absoluteBounds="7.875, 4.25, 1.5, 1">
+      <monikerRelacionBinaria Id="59524a21-90a2-4883-a915-9a2c297f9c80" />
+    </formaRelacion>
+    <formaAtributo Id="a91aaf6d-3fb2-4107-8753-b92decd56445" absoluteBounds="10.75, 2.5, 1.5, 1">
+      <monikerAtributo Id="03c1160d-d5b6-4e41-bf79-a4502e07d33c" />
+    </formaAtributo>
+    <lineaAtributo Id="4dc0aa25-4318-4677-a73b-a6999eecdedd" edgePoints="[(11.5 : 4.25); (11.5 : 3.5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <monikerEntidadTieneAtributo Id="5903bc58-479b-4d84-80ee-f7a16222e53d" />
+      <nodes>
+        <monikerFormaEntidad Id="3872b59a-0029-4828-8867-a454be8f70b0" />
+        <monikerFormaAtributo Id="a91aaf6d-3fb2-4107-8753-b92decd56445" />
+      </nodes>
+    </lineaAtributo>
+    <formaAtributo Id="04742cc9-dd9f-46cd-adfe-108731316c58" absoluteBounds="13.125, 4.125, 1.5, 1">
+      <monikerAtributo Id="ae8497ce-8aa7-48ef-b01d-4e679acdbda8" />
+    </formaAtributo>
+    <lineaAtributo Id="86446827-db7a-44ef-a998-75d4a86c6a9c" edgePoints="[(12.25 : 4.6875); (13.1308824437631 : 4.6875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <monikerEntidadTieneAtributo Id="c51e5ead-83b7-49b1-ad23-890774aaa34d" />
+      <nodes>
+        <monikerFormaEntidad Id="3872b59a-0029-4828-8867-a454be8f70b0" />
+        <monikerFormaAtributo Id="04742cc9-dd9f-46cd-adfe-108731316c58" />
+      </nodes>
+    </lineaAtributo>
+    <lineaRelacion Id="be2a427c-d124-4027-beb4-88f76ee3f4ba" edgePoints="[(9.375 : 4.75); (10.75 : 4.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <monikerRelacionBinariaReferenciasEntidad Id="e545214c-e0d7-4c3f-8d51-0fa7d4570718" />
+      <nodes>
+        <monikerFormaRelacion Id="d4e49571-cd81-4104-a8f5-87fabc59e028" />
+        <monikerFormaEntidad Id="3872b59a-0029-4828-8867-a454be8f70b0" />
+      </nodes>
+    </lineaRelacion>
+    <lineaRelacion Id="77733d57-b405-4175-8eb2-3a7a98373fab" edgePoints="[(7.875 : 4.75); (6.75 : 4.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <monikerRelacionBinariaReferenciasEntidad Id="4d7eea98-5d7e-432e-bd36-1e8bc8479000" />
+      <nodes>
+        <monikerFormaRelacion Id="d4e49571-cd81-4104-a8f5-87fabc59e028" />
+        <monikerFormaEntidad Id="6e7bdaf0-46d6-41ad-a8ce-5cb3aaa2b912" />
+      </nodes>
+    </lineaRelacion>
+    <formaAtributo Id="c69745c5-18da-4b99-a266-d8b482d6952a" absoluteBounds="5.125, 6.125, 1.5, 1">
+      <monikerAtributo Id="85891a2b-b449-422e-94e2-b87221b96d03" />
+    </formaAtributo>
+    <lineaAtributo Id="265e72a1-2c2c-4e15-b946-012bd0c578ca" edgePoints="[(5.9375 : 5.25); (5.9375 : 6.12673913570411)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <monikerEntidadTieneAtributo Id="f830d3b1-1cb8-4100-907e-9f72d04bbf62" />
+      <nodes>
+        <monikerFormaEntidad Id="6e7bdaf0-46d6-41ad-a8ce-5cb3aaa2b912" />
+        <monikerFormaAtributo Id="c69745c5-18da-4b99-a266-d8b482d6952a" />
+      </nodes>
+    </lineaAtributo>
+    <formaAtributo Id="dd6e9af8-b48b-42aa-abb9-1a99dd7d0a58" absoluteBounds="5.125, 2.875, 1.5, 1">
+      <monikerAtributo Id="91db4514-20b3-459a-bdba-eada0f819b05" />
+    </formaAtributo>
+    <lineaAtributo Id="543bf013-94e9-4e89-bc0c-06dc7e896b22" edgePoints="[(5.9375 : 4.25); (5.9375 : 3.87326086429589)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <monikerEntidadTieneAtributo Id="6dd5a322-3007-4eff-8c16-a03439c6e32e" />
+      <nodes>
+        <monikerFormaEntidad Id="6e7bdaf0-46d6-41ad-a8ce-5cb3aaa2b912" />
+        <monikerFormaAtributo Id="dd6e9af8-b48b-42aa-abb9-1a99dd7d0a58" />
+      </nodes>
+    </lineaAtributo>
+    <formaRelacion Id="f109bfe6-10b4-443e-a806-8e4acf2aec80" absoluteBounds="10.625, 6, 1.5, 1">
+      <monikerRelacionBinaria Id="6e3ebb9c-0345-4a58-a277-62eb60ffbb04" />
+    </formaRelacion>
+    <formaEntidad Id="ba3617da-efcf-4531-965c-4cb72d21ded1" absoluteBounds="10.625, 7.75, 1.5, 1">
+      <exampleElementMoniker name="/fb40dcfe-6d51-4cb0-ab14-fac6d8c2452b/Profesor" />
+    </formaEntidad>
+    <formaAtributo Id="5b5f76a9-2c33-413f-9265-9c668ec0921a" absoluteBounds="8.375, 7.75, 1.5, 1">
+      <monikerAtributo Id="0f7d51bf-d401-4d83-9107-5c38497e56f2" />
+    </formaAtributo>
+    <lineaAtributo Id="89994347-abf0-47a1-8429-ea8d738d77da" edgePoints="[(10.625 : 8.25); (9.875 : 8.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <monikerEntidadTieneAtributo Id="7880a23f-9157-440c-a56f-830b79a885af" />
+      <nodes>
+        <monikerFormaEntidad Id="ba3617da-efcf-4531-965c-4cb72d21ded1" />
+        <monikerFormaAtributo Id="5b5f76a9-2c33-413f-9265-9c668ec0921a" />
+      </nodes>
+    </lineaAtributo>
+    <formaAtributo Id="dee9b0e4-e85d-4129-852c-24224c56d67a" absoluteBounds="13.625, 7.75, 1.5, 1">
+      <monikerAtributo Id="32734610-4061-48b4-8a0e-bd29d2ce0c4e" />
+    </formaAtributo>
+    <lineaAtributo Id="09b3b8b0-a1a3-4b07-ab30-2ed6ec68dba2" edgePoints="[(12.125 : 8.25); (13.625 : 8.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <monikerEntidadTieneAtributo Id="895d1743-dfa0-4293-a8d2-b5c6df2919de" />
+      <nodes>
+        <monikerFormaEntidad Id="ba3617da-efcf-4531-965c-4cb72d21ded1" />
+        <monikerFormaAtributo Id="dee9b0e4-e85d-4129-852c-24224c56d67a" />
+      </nodes>
+    </lineaAtributo>
+    <lineaRelacion Id="45c4fc7a-e2f6-4943-b2fa-9c034c5fadff" edgePoints="[(11.375 : 7); (11.375 : 7.75)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <monikerRelacionBinariaReferenciasEntidad Id="0109b015-0605-4cbd-a43f-d4823902d719" />
+      <nodes>
+        <monikerFormaRelacion Id="f109bfe6-10b4-443e-a806-8e4acf2aec80" />
+        <monikerFormaEntidad Id="ba3617da-efcf-4531-965c-4cb72d21ded1" />
+      </nodes>
+    </lineaRelacion>
+    <lineaRelacion Id="95a37388-6135-4868-8afd-6f213a65ab7c" edgePoints="[(11.4375 : 6); (11.4375 : 5.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <monikerRelacionBinariaReferenciasEntidad Id="47fd4a0c-0b56-48b7-af8a-9431755686d2" />
+      <nodes>
+        <monikerFormaRelacion Id="f109bfe6-10b4-443e-a806-8e4acf2aec80" />
+        <monikerFormaEntidad Id="3872b59a-0029-4828-8867-a454be8f70b0" />
+      </nodes>
+    </lineaRelacion>
+  </nestedChildShapes>
+</dERAweBDDiagram>
